@@ -1,0 +1,6 @@
+{
+  "name": "HealStack Multi-Service Suite",
+  "description": "A dual-application architecture featuring 'HealStack Fresh' (Amazon-style grocery) and 'HealStack SRE' (DevOps Monitoring & Auto-Healing). Demonstrates cross-service incident response.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["DevOps Automation", "AI SRE", "E-Commerce", "Multi-Service Architecture"]
+}
